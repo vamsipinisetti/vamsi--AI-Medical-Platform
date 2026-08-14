@@ -42,3 +42,4 @@ backend/models/
 backend/.venv/
 __pycache__/
 backend/braindataset.zip
+.lovable/
